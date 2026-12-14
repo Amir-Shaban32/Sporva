@@ -2,12 +2,15 @@ import { customRateLimitHandler } from "@shared/utils/rate-limit.handler";
 import { Request } from "express";
 import { ipKeyGenerator } from "express-rate-limit";
 
+const skipRateLimit = process.env.NODE_ENV === "test";
+
 export const globalLimiterConfig = {
   windowMs: 15 * 60 * 1000,
   max: 100,
   standardHeaders: true,
   legacyHeaders: false,
   handler: customRateLimitHandler,
+  skip: () => skipRateLimit,
 };
 
 export const authLimiterConfig = {
@@ -21,6 +24,7 @@ export const authLimiterConfig = {
   standardHeaders: true,
   legacyHeaders: false,
   handler: customRateLimitHandler,
+  skip: () => skipRateLimit,
 };
 
 export const refreshTokenLimiterConfig = {
@@ -34,6 +38,7 @@ export const refreshTokenLimiterConfig = {
   standardHeaders: true,
   legacyHeaders: false,
   handler: customRateLimitHandler,
+  skip: () => skipRateLimit,
 };
 
 export const sensitiveWriteLimiterConfig = {
@@ -47,4 +52,5 @@ export const sensitiveWriteLimiterConfig = {
   standardHeaders: true,
   legacyHeaders: false,
   handler: customRateLimitHandler,
+  skip: () => skipRateLimit,
 };
