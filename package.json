@@ -10,7 +10,11 @@
     "clean": "rm -rf dist",
     "seed:admin": "tsx src/scripts/seed-admin.ts",
     "tree": "tree -I '.pnpm|dist|build|coverage|node_modules' > project-structure.txt",
-    "generate:openapi": "tsx src/scripts/generate-openapi.ts"
+    "generate:openapi": "tsx src/scripts/generate-openapi.ts",
+    "test": "env -u DATABASE_URL NODE_ENV=test node --env-file=.env.test ./node_modules/vitest/vitest.mjs",
+    "test:run": "env -u DATABASE_URL NODE_ENV=test node --env-file=.env.test ./node_modules/vitest/vitest.mjs run",
+    "test:unit": "env -u DATABASE_URL NODE_ENV=test node --env-file=.env.test ./node_modules/vitest/vitest.mjs run",
+    "test:integration": "env -u DATABASE_URL NODE_ENV=test node --env-file=.env.test ./node_modules/vitest/vitest.mjs run --config vitest.integration.config.ts"
   },
   "keywords": [],
   "author": "",
@@ -57,6 +61,7 @@
     "tsconfig-paths": "^4.2.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
     "zod-to-json-schema": "^3.25.2"
   }
 }
