@@ -14,7 +14,10 @@ export default defineConfig({
   test: {
     environment: "node",
     include: ["test/integration/**/*.test.ts"],
-    setupFiles: ["./test/setup.ts"],
+    setupFiles: [
+      "./test/setup.ts",
+      "./test/integration/setup.ts",
+    ],
     clearMocks: true,
     restoreMocks: true,
     fileParallelism: false,
