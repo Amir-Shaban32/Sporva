@@ -30,10 +30,12 @@ thresholds are enforced.
 | Date | Change | Unit | Integration | HTTP/API | Smoke | Total executed | Lines | Branches | Functions | Statements |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-14 | standings + season tests; coverage reporting | 19 | 0 | 0 | 3 | 22 | 3.77% | 2.31% | 2.32% | 3.65% |
+| 2026-12-15 | match rules + match validation tests (PR 2) | 72 | 0 | 0 | 3 | 75 | 8.02% | 12.61% | 5.33% | 7.69% |
 
-The coverage percentages are low because only the standings and season logic is
-covered so far; the rest of `src/**` is included in the denominator at 0%. They
-will move as the remaining test PRs land.
+The coverage percentages are still low because only standings, season handling,
+the match rules, and the match validation schemas are covered so far; the rest
+of `src/**` is included in the denominator at 0%. They will move as the
+remaining test PRs land.
 
 ## Combined coverage run: verified settings
 
