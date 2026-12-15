@@ -31,11 +31,12 @@ thresholds are enforced.
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-14 | standings + season tests; coverage reporting | 19 | 0 | 0 | 3 | 22 | 3.77% | 2.31% | 2.32% | 3.65% |
 | 2026-12-15 | match rules + match validation tests (PR 2) | 72 | 0 | 0 | 3 | 75 | 8.02% | 12.61% | 5.33% | 7.69% |
+| 2026-12-15 | remaining domain and shared schema tests (PR 3) | 195 | 0 | 0 | 3 | 198 | 11.69% | 13.88% | 10.67% | 11.5% |
 
 The coverage percentages are still low because only standings, season handling,
-the match rules, and the match validation schemas are covered so far; the rest
-of `src/**` is included in the denominator at 0%. They will move as the
-remaining test PRs land.
+the match rules, the match validation schemas, and the remaining domain/shared
+schemas are covered so far; the rest of `src/**` is included in the denominator
+at 0%. They will move as the remaining test PRs land.
 
 ## Combined coverage run: verified settings
 
